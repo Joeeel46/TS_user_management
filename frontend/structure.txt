@@ -1,0 +1,16 @@
+src/
+├── app/                # Redux store
+├── components/         # Reusable components (Header, Form, etc.)
+├── features/           # Redux slices (authSlice, userSlice)
+├── pages/              # Pages (Login, Register, Home, Profile, AdminDashboard)
+├── services/           # API calls using Axios
+├── types/              # TypeScript interfaces
+└── utils/              # JWT helpers etc.
+
+
+server/
+├── controllers/        # Logic (login, register, CRUD)
+├── middleware/         # JWT Auth middleware
+├── models/             # Mongoose models (User)
+├── routes/             # Route files (authRoutes, userRoutes)
+└── config/             # DB config & .env

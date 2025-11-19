@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@types/node": "^22.15.21",
+    "cloudinary": "^2.6.1",
+    "multer": "^2.0.0",
+    "save-dev": "^0.0.1-security"
+  }
+}
